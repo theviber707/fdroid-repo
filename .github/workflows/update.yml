@@ -25,7 +25,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           APPS=(
-            "theviber707/roamAgenda"
             "theviber707/listentube"
           )
           TAG="${{ github.event.client_payload.tag }}"
